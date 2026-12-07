@@ -1,0 +1,27 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+build/
+.turbo/
+coverage/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite & runtime state
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite*
+data/
+logs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
